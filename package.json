@@ -92,7 +92,7 @@
     "@aws-sdk/client-sesv2": "^3.1153.0",
     "@biomejs/biome": "^2.5.15",
     "@opencoredev/email-sdk": "^3.0.0",
-    "@types/node": "^22",
+    "@types/node": "^26",
     "@wraps.dev/email": "^0.15.1",
     "tsup": "^8.5.1",
     "typescript": "^5.9",
