@@ -94,7 +94,7 @@
     "@opencoredev/email-sdk": "^3.0.0",
     "@types/node": "^22",
     "@wraps.dev/email": "^0.15.1",
-    "tsup": "^8.5.1",
+    "tsup": "^9.0.0",
     "typescript": "^5.9",
     "vitest": "^4.1.12"
   }
